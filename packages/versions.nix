@@ -1,38 +1,38 @@
 {
   cli = {
-    version = "0.173.0";
+    version = "0.174.0";
     sources = {
       x86_64-linux = {
         target = "x86_64-unknown-linux-musl";
-        hash = "sha256-nqNmnIh43mV42K2GZTNi2fBrK8KFJHoVhXp/hFzhPew=";
+        hash = "sha256-w1TQhxRSFUnxt/aN4AwezqsWcu9iH0IegDugVqelEBM=";
       };
       aarch64-linux = {
         target = "aarch64-unknown-linux-musl";
-        hash = "sha256-YH2u05GUpXoM5Ifo3SAQBMdkjioH572n0DonXwPhokw=";
+        hash = "sha256-nxuzEqlYF4rD4IocrbOanxp+qo20neaRCOU8RQCl6Qo=";
       };
       aarch64-darwin = {
         target = "aarch64-apple-darwin";
-        hash = "sha256-EoqsO8ED7JvOuYJFszVNP+sGQpHYDuSJV1O5F0724Tw=";
+        hash = "sha256-YGE/T5LTGf/DBluMB7sTOQaerse44pBQxprtH1kiTvU=";
       };
     };
   };
 
   desktop = {
     versions = {
-      linux = "26.1123.101703";
-      darwin = "26.1123.101703";
+      linux = "26.1201.41126";
+      darwin = "26.1201.41126";
     };
     sources = {
       x86_64-linux = {
         arch = "amd64";
-        hash = "sha256-lun+GgfX2Bj7p/0BZFpf+OxKm8cXy3ICjN9YbZj/pzE=";
+        hash = "sha256-02rnMWlplgWDMsKwOWHBnnUuXDMBXUJbgGjCX4dpWqY=";
       };
       aarch64-linux = {
         arch = "arm64";
-        hash = "sha256-lurbHDs+siZYSccd0bleqkghA7OUD/ihJQ+o6siYY5E=";
+        hash = "sha256-17tYELT3nFC5y2rx54QatrIC6oWT+A8C4QPWioZgTFs=";
       };
       aarch64-darwin = {
-        hash = "sha256-Jy7erha8cCtuJe6wQBU7EM3iZgRkXorxTune0LyP40o=";
+        hash = "sha256-pIQ5JYk+1mBg6LPJrnp39VVrC57fkzSOIv1TMdyAbhM=";
       };
     };
   };
